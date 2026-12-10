@@ -1,0 +1,29 @@
+{
+  "id": "zh-asmr-merged",
+  "name": "中文ASMR",
+  "version": "1.0.2",
+  "description": "ASMRmoon；步非烟asmrgay；",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "asmrmoon.com",
+    "www.asmrmoon.com",
+    "*.asmrmoon.com",
+    "asmrgay.com",
+    "www.asmrgay.com",
+    "asmr.121231234.xyz",
+    "*.121231234.xyz",
+    "jsd.nn.ci",
+    "cdn.jsdelivr.net",
+    "raw.githubusercontent.com",
+    "i.imgur.com",
+    "imgur.com"
+  ],
+  "capabilities": [
+    "search",
+    "cover",
+    "account"
+  ],
+  "baseUrl": "https://asmrmoon.com"
+}
