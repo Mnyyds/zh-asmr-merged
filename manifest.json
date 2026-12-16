@@ -1,8 +1,8 @@
 {
   "id": "zh-asmr-merged",
   "name": "中文ASMR",
-  "version": "1.0.2",
-  "description": "ASMRmoon；步非烟asmrgay；",
+  "version": "1.0.3",
+  "description": "ASMRmoon；步非烟asmrgay；搜索可搜音频标题；",
   "runtime": "js",
   "api": 1,
   "adult": true,

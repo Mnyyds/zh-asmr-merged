@@ -944,6 +944,31 @@ module.exports = {
       }
     });
 
+    // 标题搜索：用站点 search 接口搜音频标题，归到所属创作者
+    ["moon", "gay"].forEach(function (key) {
+      const site = SITES[key];
+      let hits = [];
+      try { hits = apiSearch(site, site.root, String(query).trim(), 200); } catch (e) { return; }
+      const seen = {};
+      for (let i = 0; i < hits.length; i++) {
+        const h = hits[i];
+        const path = h.parent || h.path || "";
+        const parts = String(path).split("/").filter(Boolean);
+        // root 如 /中文音声 或 /asmr/中文音声，下一段是创作者
+        const rootParts = site.root.split("/").filter(Boolean);
+        let creator = "";
+        if (parts.length > rootParts.length) creator = parts[rootParts.length];
+        if (!creator || creator.indexOf("步非烟") >= 0) continue;
+        if (seen[creator]) continue;
+        seen[creator] = 1;
+        let exists = false;
+        for (let j = 0; j < matched.length; j++) {
+          if (matched[j].type === "creator" && matched[j].siteKey === key && matched[j].name === creator) exists = true;
+        }
+        if (!exists) matched.push({ type: "creator", siteKey: key, name: creator });
+      }
+    });
+
     const items = matched.map(function (x) {
       if (x.type === "bufei") return dramaOfBufeiSeason(x.season);
       return dramaOfCreator(x.siteKey, x.name);
