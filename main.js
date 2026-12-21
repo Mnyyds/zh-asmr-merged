@@ -703,21 +703,21 @@ const COVER_NAMES = new Set([
 ]);
 
 // 无官方封面时，在用户提供的自定义封面中按名字轮换
-// 自定义封面放在本模块仓库 covers/ 下，走 jsDelivr CDN（与软件拉模块同一 CDN）
-// 原先放在外部图床，手机端连不上导致封面不显示，1.0.4 起改仓库 CDN
+// 自定义封面放在用户自己的 ImgBB 私密相册「中文ASMR封面」，图已压小（每张32-117KB）
+// 原先放在国外图床且原图过大，手机端下载慢、列表先空着等缓存，1.0.4 起改 ImgBB
 const NEUTRAL_COVERS = [
-  "https://cdn.jsdelivr.net/gh/Mnyyds/zh-asmr-merged@main/covers/cover-01.jpg",
-  "https://cdn.jsdelivr.net/gh/Mnyyds/zh-asmr-merged@main/covers/cover-02.jpg",
-  "https://cdn.jsdelivr.net/gh/Mnyyds/zh-asmr-merged@main/covers/cover-03.jpg",
-  "https://cdn.jsdelivr.net/gh/Mnyyds/zh-asmr-merged@main/covers/cover-04.jpg",
-  "https://cdn.jsdelivr.net/gh/Mnyyds/zh-asmr-merged@main/covers/cover-05.jpg",
-  "https://cdn.jsdelivr.net/gh/Mnyyds/zh-asmr-merged@main/covers/cover-06.jpg",
-  "https://cdn.jsdelivr.net/gh/Mnyyds/zh-asmr-merged@main/covers/cover-07.jpg",
-  "https://cdn.jsdelivr.net/gh/Mnyyds/zh-asmr-merged@main/covers/cover-08.jpg",
-  "https://cdn.jsdelivr.net/gh/Mnyyds/zh-asmr-merged@main/covers/cover-09.jpg",
-  "https://cdn.jsdelivr.net/gh/Mnyyds/zh-asmr-merged@main/covers/cover-10.jpg",
-  "https://cdn.jsdelivr.net/gh/Mnyyds/zh-asmr-merged@main/covers/cover-11.jpg",
-  "https://cdn.jsdelivr.net/gh/Mnyyds/zh-asmr-merged@main/covers/cover-12.jpg"
+  "https://i.ibb.co/Q5CCkyF/cover-01.jpg",
+  "https://i.ibb.co/1Y9RfYyY/cover-02.jpg",
+  "https://i.ibb.co/ZZ52d7J/cover-03.jpg",
+  "https://i.ibb.co/nMR9wBWQ/cover-04.jpg",
+  "https://i.ibb.co/JwCd4z7t/cover-05.jpg",
+  "https://i.ibb.co/5hTxkvXt/cover-06.jpg",
+  "https://i.ibb.co/bMPxn0NX/cover-07.jpg",
+  "https://i.ibb.co/hRMZrJMj/cover-08.jpg",
+  "https://i.ibb.co/TxrJpgm9/cover-09.jpg",
+  "https://i.ibb.co/BVHCjrV6/cover-10.jpg",
+  "https://i.ibb.co/g114hXP/cover-11.jpg",
+  "https://i.ibb.co/tM49yr6S/cover-12.jpg"
 ];
 
 function neutralCoverByIndex(index) {
