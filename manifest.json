@@ -1,8 +1,8 @@
 {
   "id": "zh-asmr-merged",
   "name": "中文ASMR",
-  "version": "1.0.3",
-  "description": "中文ASMR模块：ASMRmoon；步非烟；搜索可搜音频标题；",
+  "version": "1.0.4",
+  "description": "中文ASMR模块：ASMRmoon；步非烟；搜索可搜音频标题；自定义封面走仓库CDN；",
   "runtime": "js",
   "api": 1,
   "adult": true,
@@ -16,9 +16,8 @@
     "*.121231234.xyz",
     "jsd.nn.ci",
     "cdn.jsdelivr.net",
-    "raw.githubusercontent.com",
-    "i.imgur.com",
-    "imgur.com"
+    "fastly.jsdelivr.net",
+    "raw.githubusercontent.com"
   ],
   "capabilities": [
     "search",
